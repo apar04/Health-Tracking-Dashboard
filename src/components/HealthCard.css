@@ -1,0 +1,45 @@
+.health-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 18px 22px;
+  border-radius: 14px;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.health-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.health-card-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-right: 18px;
+  transition: 0.2s ease-in-out;
+}
+
+.health-card:hover .health-card-icon {
+  transform: rotate(8deg);
+}
+
+.health-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.health-card-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 2px 0 0;
+  color: #111;
+}

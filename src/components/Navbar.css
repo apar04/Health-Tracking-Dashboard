@@ -1,0 +1,65 @@
+/* Main navbar container */
+.navbar-container {
+  width: 100%;
+  padding: 12px 30px;
+  background: #0d6efd; /* bootstrap primary color */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo Left */
+.navbar-logo {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Right UL */
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Right Links */
+.navbar-right li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s ease-in-out;
+}
+
+.navbar-right li a:hover {
+  color: #ffe082;
+}
+
+/* Logout Button Highlight */
+.logout-btn {
+  font-weight: 600;
+  color: #ffdbdb !important;
+}
+
+.logout-btn:hover {
+  color: #ffb3b3 !important;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .navbar-right {
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
